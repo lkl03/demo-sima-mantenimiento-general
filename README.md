@@ -1,2 +1,7 @@
-# demo-sima-mantenimiento-general
-Demo web para SIMA-Mantenimiento general — diseñada por eterlab.
+# SIMA-Mantenimiento general
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
